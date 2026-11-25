@@ -2,7 +2,7 @@ export const seedEvents = [
   {
     title: "Geleceğin Yazılımcıları Semineri",
     category: "Seminer",
-    date: "2026-11-15",
+    date: "01-12-2026",
     time: "10:00",
     location: "SDÜ Prof. Dr. M. Lütfü Çakmakçı Kültür Merkezi, Isparta",
     capacity: 500,
@@ -11,7 +11,7 @@ export const seedEvents = [
   {
     title: "Bilecik'te Web 3.0 Atölyesi",
     category: "Atölye",
-    date: "2026-11-20",
+    date: "15-01-2026",
     time: "14:00",
     location: "Bilecik Şeyh Edebali Üniversitesi Bilgisayar Lab",
     capacity: 40,
@@ -20,16 +20,25 @@ export const seedEvents = [
   {
     title: "Gül Hasadı ve Tarım Teknolojileri",
     category: "Söyleşi",
-    date: "2026-11-25",
+    date: "08-12-2026",
     time: "15:30",
     location: "Isparta Meydan AVM Etkinlik Alanı",
     capacity: 120,
     description: "Geleneksel gül tarımı ile IoT (Nesnelerin İnterneti) teknolojilerinin buluşması üzerine keyifli bir sohbet."
   },
   {
+    title: "React ile Frontend Atölyesi",
+    category: "Atölye",
+    date: "05-02-2026",
+    time: "10:00",
+    location: "SDÜ Bilgisayar Mühendisliği Lab 1",
+    capacity: 30,
+    description: "Sıfırdan React öğreniyoruz. Kendi kişisel web siteni geliştirmek için bilgisayarını al ve gel."
+  },
+  {
     title: "Ulusal Kodlama Yarışması (Hackathon)",
     category: "Yarışma",
-    date: "2026-12-01",
+    date: "15-12-2026",
     time: "09:00",
     location: "Türkiye Geneli (Online Katılım)",
     capacity: 250,
@@ -38,19 +47,10 @@ export const seedEvents = [
   {
     title: "Isparta Siber Güvenlik Zirvesi",
     category: "Söyleşi",
-    date: "2026-12-10",
+    date: "17-12-2026",
     time: "11:00",
     location: "SDÜ Mühendislik Fakültesi E-Blok Amfi",
     capacity: 150,
     description: "Sektörün önde gelen siber güvenlik uzmanlarıyla siber tehditler ve kariyer üzerine soru-cevap etkinliği."
-  },
-  {
-    title: "React ile Frontend Atölyesi",
-    category: "Atölye",
-    date: "2026-12-15",
-    time: "10:00",
-    location: "SDÜ Bilgisayar Mühendisliği Lab 1",
-    capacity: 30,
-    description: "Sıfırdan React öğreniyoruz. Kendi kişisel web siteni geliştirmek için bilgisayarını al ve gel."
   }
 ];
